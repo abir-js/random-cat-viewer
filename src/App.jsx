@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./App.css";
-import Loader from "./Loader"; // 
+import Loader from "./Loader";
 
 function App() {
   const [cat, setCat] = useState(null);
@@ -32,10 +32,8 @@ function App() {
         {loading ? "Loading..." : "Get Random Cat"}
       </button>
 
-      {/* 👇 Use your Loader */}
       {loading && <Loader />}
 
-      {/* 👇 Show data only when ready */}
       {cat && !loading && (
         <div className="card">
           <h2>{cat.name}</h2>
